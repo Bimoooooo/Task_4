@@ -170,6 +170,7 @@ export default function AllPerks() {
               </label>
               <select
                 className="input"
+                placeholder="Select merchant..."
                 onChange={e => setMerchantFilter(e.target.value)}
               >
                 <option value="">All Merchants</option>
@@ -308,4 +309,3 @@ export default function AllPerks() {
     </div>
   )
 }
-
